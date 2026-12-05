@@ -5,11 +5,6 @@
 **Current repository:**
 [cat-cat2/DM32-nxdn-p25-unrestricted](https://github.com/cat-cat2/DM32-nxdn-p25-unrestricted)\
 
-**Want firmware for your radio?** Gift me one from my wishlist and I'll
-port the firmware: **https://throne.com/lyraarsgoetia**
-
-Join my Telegram group: https://t.me/+fGNVb8mR-eliYmMx
-
 Open-source firmware for the **Baofeng DM-32UV** with **DMR, P25,
 NXDN48, NXDN96, M17, YSF, and D-STAR**.
 
