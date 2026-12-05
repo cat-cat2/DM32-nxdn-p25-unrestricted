@@ -29,7 +29,7 @@ OPTIONAL_MODULES = {
 }
 EXPERIMENTAL_MODULES = {'monitor-scan': 'MONITOR_SCAN', 'cw': 'CW', 'satellite': 'SATELLITE_TLE'}
 PATCHES = (
-	'base.patch', 'channel-aes-ysf.patch', 'vfo-rx-bands.patch', 'ysf-tx-pcm.patch',
+	'base.patch', 'rf-fixes.patch', "remove-tx-guard.patch", 'channel-aes-ysf.patch', 'vfo-rx-bands.patch', 'ysf-tx-pcm.patch',
 	'ysf-vfo-identity.patch',
 	'vfo-digital.patch',
 	'dmr-motorola-privacy.patch',
