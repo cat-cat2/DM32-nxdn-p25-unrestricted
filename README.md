@@ -4,13 +4,6 @@
 [donttellmeimcute/DM32-nxdn-p25](https://github.com/donttellmeimcute/DM32-nxdn-p25).\
 **Current repository:**
 [cat-cat2/DM32-nxdn-p25-unrestricted](https://github.com/cat-cat2/DM32-nxdn-p25-unrestricted)\
-**Current README:**
-<https://github.com/cat-cat2/DM32-nxdn-p25-unrestricted/blob/main/README.md>
-
-[![Gift me a radio on
-Throne](https://img.shields.io/badge/Throne-Gift%20me%20a%20radio-ff69b4?style=for-the-badge)](https://throne.com/lyraarsgoetia)
-[![Support me on
-Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/lyraarsgoetia)
 
 **Want firmware for your radio?** Gift me one from my wishlist and I'll
 port the firmware: **https://throne.com/lyraarsgoetia**
