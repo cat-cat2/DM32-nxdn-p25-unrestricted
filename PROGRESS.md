@@ -1,8 +1,8 @@
-# DM-32 Progress
+# DM32 Progress
 
-I have found in testing with [SDRTrunk](https://github.com/dsheirer/sdrtrunk) on 918mhz I could see a clear rf signal as a red line but no audio on FM (I did not test any other protocols). On 740mhz (FD6818 has been tested to be good on 740mhz) I was unable to test because of a stronger signal. Reason I think I was able to see clear rf signal on [SDRTrunk](https://github.com/dsheirer/sdrtrunk) for 918mhz I'm pretty sure my dm32 has FD6818B (newer version of FD6818) that's why but I don't know for sure I could be wrong.
+I have found in testing with [SDRTrunk](https://github.com/dsheirer/sdrtrunk) on DM32 doing 918mhz I could see a clear rf signal as a red line but no audio on FM (I did not test any other protocols). On 740mhz (FD6818 has been tested to be good on 740mhz) I was unable to test because of a stronger signal. The reason I think I was able to see clear rf signal on [SDRTrunk](https://github.com/dsheirer/sdrtrunk) for 918mhz I'm pretty sure my DM32 has FD6818B (newer version of FD6818) but I don't know for sure I could be wrong.
 
-# DM-32 Update Progress
+# DM32 Update Progress
 
 ## 1.0.0v 12/4/2026 bug fixes 
 I fixed bug were you could only go up to 740mhz, so I made it go up to 1300mhz.
