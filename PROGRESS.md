@@ -8,4 +8,4 @@ I have found in testing with [SDRTrunk](https://github.com/dsheirer/sdrtrunk) on
 I fixed bug were you could only go up to 740mhz, so I made it go up to 1300mhz.
 
 ## 1.0.0v 12/4/2026 Allowed Transmitting on non ham bands 
-I have done this because you can receive on non ham bands but I also wanted to transmit and I assume that others want the same so I made this repo.
+I have done this because you can receive on non ham bands on [DM32-nxdn-p25](https://github.com/donttellmeimcute/DM32-nxdn-p25) but I also wanted to transmit on non ham bands and I assumed that others wanted todo the same so I made this repo.
